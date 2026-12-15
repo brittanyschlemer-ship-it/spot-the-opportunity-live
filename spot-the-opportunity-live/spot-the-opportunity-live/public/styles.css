@@ -63,10 +63,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .slist{max-height:260px;overflow:auto;margin:0;padding:0;list-style:none}
 .slist li button{width:100%;text-align:left;background:#fff;color:var(--dk);border-radius:8px;padding:8px 10px;margin-bottom:3px;font-weight:600}
 .slist li.on button{background:var(--lime)}
-.team{border:1px solid #d8e2d6;border-radius:12px;padding:10px 12px;margin-bottom:10px}
-.team input[type=text]{font:700 16px Arial;padding:6px 8px;border:2px solid #cdd8cb;border-radius:8px;width:150px}
-.team .tot{margin-left:auto;font:700 22px Arial}
-.team button{padding:7px 10px;font-size:13px}
 .tdisp{font:700 44px Arial;color:var(--dk)}
 .hint{color:#55705f;font-size:13px}
 @media (max-width:1100px){.cwrap{grid-template-columns:1fr}}

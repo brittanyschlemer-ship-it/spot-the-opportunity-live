@@ -1,6 +1,6 @@
 # Spot the Opportunity: live gameshow (everyone in one room)
 
-Send everyone one link. Everyone joins on their own phone or laptop, answers every question individually, and the final leaderboard shows the winner: **most correct, and quickest**. No teams and no breakout rooms.
+Send everyone one link. Everyone joins on their own phone or laptop, answers every question individually, and the final leaderboard shows the winner: **most correct, and quickest**.
 
 ## How a session works
 
