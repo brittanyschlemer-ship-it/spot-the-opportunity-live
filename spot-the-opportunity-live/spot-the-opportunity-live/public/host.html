@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spot the Opportunity | Facilitator</title><link rel="stylesheet" href="/styles.css">
+<style>.mrow{display:flex;gap:10px;align-items:center;padding:5px 0;border-top:1px solid #edf2eb;font-size:14px}.mrow .n{flex:1;font-weight:700}.mrow small{color:#55705f}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px}.stat div{background:#eef3ec;border-radius:10px;padding:10px;text-align:center}.stat b{display:block;font:700 28px Arial;color:#1F6B3C}
+.pbar{height:12px;background:#dfe9dc;border-radius:6px;overflow:hidden;margin:2px 0 8px}.pbar i{display:block;height:100%;background:#1F6B3C}
+.dotg{color:#1BB27E}.dotx{color:#b7bed0}</style></head>
+<body class="control"><div class="cwrap">
+<div>
+ <div class="panel"><h3>1. SEND THIS LINK TO EVERYONE</h3>
+  <div class="row"><input id="link" type="text" readonly style="flex:1;padding:9px;border:2px solid #cdd8cb;border-radius:8px;font:15px Arial"><button id="copy" class="alt">Copy link</button></div>
+  <p class="hint" style="margin:8px 0 0">Game code <b id="gcode"></b> &middot; <b id="joined">0</b> trainers joined &middot; <span id="conn">connecting&hellip;</span></p></div>
+ <div class="panel"><h3>2. NOW SHOWING</h3><div class="pv"><div class="scale" id="pvcur"></div></div>
+  <p id="nowname" style="font-weight:700;margin:10px 0 2px"></p><p id="nextname" class="hint" style="margin:0 0 10px"></p>
+  <div class="row"><button id="prev" class="gh">&larr; Back</button><button id="next" class="alt">Next &rarr;</button><button id="open" class="gh">Open presenter window</button></div>
+  <p class="hint">Share the <b>presenter window</b> on your call. Everyone answers on their own phone or laptop. Arrow keys also change slides.</p></div>
+ <div class="panel"><h3>TIMER</h3><div class="tdisp" id="tdisp">&ndash;</div>
+  <div class="row" style="margin-top:8px"><button id="tstart">Start</button><button id="treset" class="gh">Reset</button><button id="tplus" class="gh">+30 sec</button><button id="tclose" class="gh">End round now</button></div>
+  <p class="hint" id="thint"></p></div>
+ <div class="panel"><h3>SLIDES</h3><ul class="slist" id="slist"></ul></div>
+</div>
+<div>
+ <div class="panel"><h3>FACILITATOR NOTES</h3><div class="notes" id="notes"></div><p id="cheat" style="font-weight:700;color:#1F6B3C;margin:12px 0 0"></p></div>
+ <div class="panel"><h3>ANSWER KEY (FACILITATOR ONLY)</h3><div class="key" id="key"></div></div>
+ <div class="panel"><h3>LIVE: THIS ROUND</h3><div id="live"></div></div>
+ <div class="panel"><h3>STANDINGS (ONLY YOU CAN SEE THIS)</h3><div id="stand"></div><p class="hint">Trainers see scores only on the final leaderboard slide. Points are automatic: 1,000 per correct answer plus up to 500 for speed.</p></div>
+ <div class="panel"><h3>TRAINERS</h3><div id="roster"></div></div>
+ <div class="panel"><h3>HOW SCORING WORKS</h3><div class="key"><ul>
+  <li><b>+1,000</b> for every correct answer, <b>+up to 500</b> speed bonus (the faster you are right, the more you earn). Wrong or missed = 0.</li>
+  <li>15 questions: Round 1 has 6, Round 2 has 2 + 2, Round 3 has 5 (including an ordering question). Maximum 22,500.</li>
+  <li><b>Winner:</b> most points. <b>Tie-break:</b> fastest total answer time.</li></ul></div>
+  <button id="resetall" class="gh">Reset game (keep trainers, clear answers)</button></div>
+</div></div>
+<script src="/slides.js"></script><script src="/common.js"></script><script src="/host.js"></script></body></html>

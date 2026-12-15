@@ -1,0 +1,12 @@
+# Optional: Render dashboard > New > Blueprint > pick this repo. (Or create a Web Service by hand; see README.md.)
+services:
+  - type: web
+    name: spot-the-opportunity-live
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
